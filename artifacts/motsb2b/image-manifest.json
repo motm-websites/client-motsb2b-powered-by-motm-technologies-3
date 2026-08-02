@@ -1,0 +1,74 @@
+{
+  "hero-poster": {
+    "id": "hero-poster",
+    "prompt": "A cinematic, real-world business scene. A B2B commercial meeting between Indian business professionals in a modern corporate conference room, warm professional lighting, medium close-up, shallow depth of field. Realistic, premium stock-photo quality, no text, no logos, no watermarks.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "home",
+    "path": "public/images/hero-poster.png"
+  },
+  "case-epc": {
+    "id": "case-epc",
+    "prompt": "An industrial EPC site in India. Modern engineering infrastructure being developed. Cinematic lighting, realistic photography, wide angle, professional. No text, no logos, no watermarks.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "projects",
+    "path": "public/images/case-epc.png"
+  },
+  "case-precision": {
+    "id": "case-precision",
+    "prompt": "Close-up of a highly polished precision metal component being measured or inspected in a modern Indian manufacturing facility. Clean, well-lit factory environment, realistic photography. No text, no logos.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "projects",
+    "path": "public/images/case-precision.png"
+  },
+  "case-automation": {
+    "id": "case-automation",
+    "prompt": "A modern industrial automation control panel with glowing indicators and robotic arms in the blurred background. Premium industrial facility in India, high-tech vibe, realistic lighting. No text, no logos.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "projects",
+    "path": "public/images/case-automation.png"
+  },
+  "insights-post-1": {
+    "id": "insights-post-1",
+    "prompt": "A professional Indian business meeting on a shop floor of a modern manufacturing plant. Discussing plans, professional attire, industrial setting, realistic photography. No text, no logos.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "insights",
+    "path": "public/images/insights-post-1.png"
+  },
+  "insights-post-2": {
+    "id": "insights-post-2",
+    "prompt": "A high-end corporate strategy board with sticky notes and charts in an Indian corporate office. Warm lighting, depth of field focusing on the strategy, realistic. No text, no logos.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "insights",
+    "path": "public/images/insights-post-2.png"
+  },
+  "insights-post-3": {
+    "id": "insights-post-3",
+    "prompt": "A professional Indian sales executive working on a modern laptop in a bright corporate office, calendar and diary open, actively scheduling meetings. Realistic, premium photography. No text, no logos.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "insights",
+    "path": "public/images/insights-post-3.png"
+  },
+  "og-image": {
+    "id": "og-image",
+    "prompt": "A premium conceptual representation of B2B business growth and sales pipeline. Abstract interconnected nodes over a clean bright corporate background. Teal and navy colors, professional, realistic rendering. No text, no logos.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 630,
+    "section": "seo",
+    "path": "public/images/og-image.png"
+  }
+}

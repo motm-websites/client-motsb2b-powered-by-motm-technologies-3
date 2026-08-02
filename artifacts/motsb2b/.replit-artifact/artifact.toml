@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "MOTSB2B — B2B Lead Generation Website"
+description = "A premium, conversion-focused B2B lead generation website for MOTSB2B (powered by MOTM Technologies). Targets Indian manufacturers, industrial companies, and B2B tech firms seeking qualified sales pipeline, appointment setting, ABM, and sales outsourcing services. The site is designed to convert high-intent B2B searches into qualified consultations."
+version = "1.0.0"
+id = "artifacts/motsb2b"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19388
+
+[services.development]
+run = "pnpm --filter @workspace/motsb2b run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/motsb2b", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/motsb2b/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19388"
+BASE_PATH = "/"
