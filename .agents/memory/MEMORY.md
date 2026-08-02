@@ -1,0 +1,1 @@
+- [Tailwind v4 color token registration](tailwind-v4-color-tokens.md) — raw palette tokens need --color-* in @theme inline or bg-navy/text-navy silently produce no-op styles (invisible text on dark sections).
