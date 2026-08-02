@@ -12,7 +12,12 @@ export function Footer() {
           {/* Brand & Address */}
           <div className="md:col-span-1 space-y-6">
             <div className="h-10 flex items-center">
-              <span className="font-display font-bold text-2xl tracking-tight">MOTSB2B</span>
+              <img
+                src="/logo.png"
+                alt="MOTSB2B"
+                className="h-full w-auto object-contain"
+                style={{ maxHeight: "40px" }}
+              />
             </div>
             <p className="text-white/70 text-sm leading-relaxed">
               India's search-first commercial B2B lead generation website focused on converting high-intent searches into qualified sales opportunities.

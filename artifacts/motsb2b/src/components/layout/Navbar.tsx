@@ -43,8 +43,13 @@ export function Navbar() {
           <div className="flex justify-between items-center h-20">
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center h-12">
-              <Link href="/" className="font-display font-bold text-2xl text-navy tracking-tight hover:opacity-80 transition-opacity">
-                MOTSB2B
+              <Link href="/" className="block h-12 hover:opacity-80 transition-opacity" aria-label="MOTSB2B Home">
+                <img
+                  src="/logo.png"
+                  alt="MOTSB2B"
+                  className="h-full w-auto object-contain"
+                  style={{ maxHeight: "48px" }}
+                />
               </Link>
             </div>
 
