@@ -60,10 +60,10 @@ Preferred Contact: ${formData.preferredContact}
         <meta name="description" content="Request a Lead Generation Assessment. Tell us your target market and sales objective." />
       </Helmet>
 
-      <section className="pt-24 pb-16 bg-white border-b border-border">
+      <section className="pt-24 pb-16 bg-card border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-navy tracking-tight mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight mb-6">
               Start Building Your Pipeline
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
@@ -79,13 +79,13 @@ Preferred Contact: ${formData.preferredContact}
             
             {/* Form Column */}
             <div className="lg:col-span-3">
-              <div className="bg-white p-8 md:p-10 rounded-2xl shadow-sm border border-border">
+              <div className="bg-card p-8 md:p-10 rounded-2xl shadow-[0_1px_0_rgba(255,255,255,0.05)] border border-border">
                 {isSuccess ? (
                   <div className="py-16 flex flex-col items-center justify-center text-center space-y-4">
-                    <div className="w-20 h-20 rounded-full bg-teal-50 flex items-center justify-center text-teal-600 mb-4">
+                    <div className="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-4">
                       <CheckCircle2 className="w-10 h-10" />
                     </div>
-                    <h2 className="text-3xl font-display font-bold text-navy">Request Received</h2>
+                    <h2 className="text-3xl font-display font-bold text-white">Request Received</h2>
                     <p className="text-lg text-muted-foreground max-w-md">
                       Thank you. Our team will review your details and contact you shortly to schedule your assessment.
                     </p>
@@ -99,7 +99,7 @@ Preferred Contact: ${formData.preferredContact}
                     )}
                     
                     <div className="space-y-6">
-                      <h3 className="text-xl font-display font-bold text-navy border-b border-border pb-2">1. Contact Details</h3>
+                      <h3 className="text-xl font-display font-bold text-white border-b border-border pb-2">1. Contact Details</h3>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <div className="space-y-2">
                           <Label htmlFor="name">Full Name *</Label>
@@ -130,7 +130,7 @@ Preferred Contact: ${formData.preferredContact}
                     </div>
 
                     <div className="space-y-6">
-                      <h3 className="text-xl font-display font-bold text-navy border-b border-border pb-2">2. Company Information</h3>
+                      <h3 className="text-xl font-display font-bold text-white border-b border-border pb-2">2. Company Information</h3>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <div className="space-y-2">
                           <Label htmlFor="company">Company Name *</Label>
@@ -172,7 +172,7 @@ Preferred Contact: ${formData.preferredContact}
                     </div>
 
                     <div className="space-y-6">
-                      <h3 className="text-xl font-display font-bold text-navy border-b border-border pb-2">3. Requirements</h3>
+                      <h3 className="text-xl font-display font-bold text-white border-b border-border pb-2">3. Requirements</h3>
                       <div className="space-y-4">
                         <div className="space-y-2">
                           <Label htmlFor="product">Product or Service Overview</Label>
@@ -213,8 +213,8 @@ Preferred Contact: ${formData.preferredContact}
                 </div>
               </div>
 
-              <div className="bg-white p-8 rounded-2xl border border-border shadow-sm">
-                <h3 className="font-display font-bold text-xl text-navy mb-4">What happens next?</h3>
+              <div className="bg-card p-8 rounded-2xl border border-border shadow-[0_1px_0_rgba(255,255,255,0.05)]">
+                <h3 className="font-display font-bold text-xl text-white mb-4">What happens next?</h3>
                 <ul className="space-y-4">
                   <li className="flex gap-3">
                     <span className="flex items-center justify-center w-6 h-6 rounded-full bg-accent text-primary font-bold text-sm shrink-0">1</span>

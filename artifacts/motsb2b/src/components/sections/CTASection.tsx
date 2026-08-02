@@ -19,7 +19,7 @@ export function CTASection({
       {/* Decorative grain/pattern */}
       <div className="absolute inset-0 bg-grain opacity-10 pointer-events-none"></div>
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
-        <div className="absolute -top-[50%] -right-[10%] w-[70%] h-[150%] rounded-full bg-teal-500/10 blur-[100px]"></div>
+        <div className="absolute -top-[50%] -right-[10%] w-[70%] h-[150%] rounded-full bg-primary/100/10 blur-[100px]"></div>
         <div className="absolute -bottom-[50%] -left-[10%] w-[70%] h-[150%] rounded-full bg-blue-500/10 blur-[100px]"></div>
       </div>
       

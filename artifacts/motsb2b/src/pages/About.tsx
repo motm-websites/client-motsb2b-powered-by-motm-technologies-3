@@ -14,9 +14,9 @@ export default function About() {
       </Helmet>
 
       {/* Hero */}
-      <section className="pt-24 pb-16 bg-white">
+      <section className="pt-24 pb-16 bg-card">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-navy tracking-tight mb-6 max-w-4xl mx-auto leading-tight">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight mb-6 max-w-4xl mx-auto leading-tight">
             The Problem Is Usually Not a Lack of Leads. It Is a Lack of Qualified Market Development.
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
@@ -48,20 +48,20 @@ export default function About() {
       </section>
 
       {/* Philosophy */}
-      <section className="py-24 bg-white border-b border-border">
+      <section className="py-24 bg-card border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-lg border border-border">
+            <div className="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-[0_8px_32px_rgba(0,0,0,0.5)] border border-border">
               {/* Optional editorial fallback for about section since no specific prompt was given, using a generic slot that falls back to panel */}
               <ImageSlot id="about-mission" className="w-full aspect-square md:aspect-video" />
             </div>
             <div className="order-1 lg:order-2">
-              <h2 className="text-3xl md:text-4xl font-display font-bold text-navy mb-6">Our Approach & Values</h2>
+              <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-6">Our Approach & Values</h2>
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                 No responsible B2B sales partner should guarantee revenue without understanding the product, market, competition and sales cycle. MOTSB2B defines activity, qualification and opportunity metrics before execution.
               </p>
-              <div className="bg-light-grey p-6 rounded-xl border border-border/50">
-                <h3 className="font-bold text-navy mb-3 flex items-center gap-2">
+              <div className="bg-light-grey p-6 rounded-xl border border-border">
+                <h3 className="font-bold text-white mb-3 flex items-center gap-2">
                   <ShieldAlert className="w-5 h-5 text-destructive" />
                   What Makes Us Different vs a Database Vendor
                 </h3>
@@ -78,15 +78,15 @@ export default function About() {
       <section className="py-24 bg-light-grey">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-display font-bold text-navy">Core Differentiators</h2>
+            <h2 className="text-3xl md:text-4xl font-display font-bold text-white">Core Differentiators</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {differentiators.map((diff, i) => (
-              <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-border">
+              <div key={i} className="bg-card p-8 rounded-2xl shadow-[0_1px_0_rgba(255,255,255,0.05)] border border-border">
                 <div className="w-12 h-12 rounded-lg bg-accent/30 flex items-center justify-center mb-6">
                   <Target className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold text-navy mb-3">{diff.title}</h3>
+                <h3 className="text-xl font-bold text-white mb-3">{diff.title}</h3>
                 <p className="text-muted-foreground">{diff.description}</p>
               </div>
             ))}
@@ -95,16 +95,16 @@ export default function About() {
       </section>
 
       {/* Qualification Framework */}
-      <section className="py-24 bg-white">
+      <section className="py-24 bg-card">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-display font-bold text-navy mb-4">Qualification Framework</h2>
+            <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-4">Qualification Framework</h2>
             <p className="text-lg text-muted-foreground">Clear definitions for every stage of the pipeline.</p>
           </div>
           
           <div className="space-y-4">
             {qualificationFramework.map((stage, i) => (
-              <div key={i} className="flex flex-col sm:flex-row gap-6 bg-white p-6 rounded-xl border border-border shadow-sm items-start sm:items-center">
+              <div key={i} className="flex flex-col sm:flex-row gap-6 bg-card p-6 rounded-xl border border-border shadow-[0_1px_0_rgba(255,255,255,0.05)] items-start sm:items-center">
                 <div className="bg-navy text-white px-4 py-2 rounded-lg font-bold min-w-[200px] text-center shrink-0 shadow-inner">
                   {stage.stage}
                 </div>

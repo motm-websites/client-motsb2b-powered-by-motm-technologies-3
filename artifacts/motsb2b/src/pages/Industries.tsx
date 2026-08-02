@@ -14,9 +14,9 @@ export default function Industries() {
         <meta name="description" content="Specialised B2B lead generation for Manufacturing, Industrial Machinery, Engineering, Automation, and Enterprise Tech." />
       </Helmet>
 
-      <section className="pt-24 pb-16 bg-white">
+      <section className="pt-24 pb-16 bg-card">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-navy tracking-tight mb-6">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight mb-6">
             Industries We Serve
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
@@ -29,8 +29,8 @@ export default function Industries() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
             {industries.map((ind, i) => (
-              <div key={ind.name} className="bg-white rounded-2xl border border-border shadow-sm p-8 flex flex-col h-full hover:shadow-md transition-shadow">
-                <h2 className="text-2xl font-display font-bold text-navy mb-6 pb-4 border-b border-border/50">{ind.name}</h2>
+              <div key={ind.name} className="bg-card rounded-2xl border border-border shadow-[0_1px_0_rgba(255,255,255,0.05)] p-8 flex flex-col h-full hover:shadow-[0_4px_24px_rgba(0,0,0,0.4)] transition-shadow">
+                <h2 className="text-2xl font-display font-bold text-white mb-6 pb-4 border-b border-border">{ind.name}</h2>
                 
                 <div className="space-y-5 flex-1">
                   <div>
@@ -47,11 +47,11 @@ export default function Industries() {
                   </div>
                   <div>
                     <h3 className="text-xs font-bold uppercase tracking-wider text-primary mb-1">Our Approach</h3>
-                    <p className="text-sm font-medium text-navy bg-accent/20 p-3 rounded-lg border border-primary/10">{ind.approach}</p>
+                    <p className="text-sm font-medium text-white bg-accent/20 p-3 rounded-lg border border-primary/10">{ind.approach}</p>
                   </div>
                 </div>
                 
-                <div className="mt-8 pt-4 border-t border-border/50 flex justify-between items-center text-xs text-muted-foreground">
+                <div className="mt-8 pt-4 border-t border-border flex justify-between items-center text-xs text-muted-foreground">
                   <span className="font-semibold">Channels:</span>
                   <span>{ind.channels}</span>
                 </div>

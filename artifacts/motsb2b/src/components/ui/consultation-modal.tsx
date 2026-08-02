@@ -48,10 +48,10 @@ export function ConsultationModal({ children, prefillMessage, prefillIndustry }:
       <DialogTrigger asChild>
         {children || <Button>Get a B2B Pipeline Plan</Button>}
       </DialogTrigger>
-      <DialogContent className="sm:max-w-[500px] p-0 overflow-hidden bg-white">
+      <DialogContent className="sm:max-w-[500px] p-0 overflow-hidden bg-card">
         {isSuccess ? (
           <div className="p-8 flex flex-col items-center justify-center text-center space-y-4">
-            <div className="w-16 h-16 rounded-full bg-teal-50 flex items-center justify-center text-teal-600 mb-2">
+            <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2">
               <CheckCircle2 className="w-8 h-8" />
             </div>
             <DialogTitle className="text-2xl font-bold">Assessment Requested</DialogTitle>
@@ -66,7 +66,7 @@ export function ConsultationModal({ children, prefillMessage, prefillIndustry }:
           <form onSubmit={handleSubmit} className="flex flex-col h-full max-h-[85vh]">
             <div className="p-6 pb-4 border-b">
               <DialogHeader>
-                <DialogTitle className="text-2xl font-display text-navy">Get a B2B Pipeline Plan</DialogTitle>
+                <DialogTitle className="text-2xl font-display text-white">Get a B2B Pipeline Plan</DialogTitle>
                 <DialogDescription>
                   Tell us your product, target industry and sales objective. We will outline a practical market-development approach.
                 </DialogDescription>
@@ -129,7 +129,7 @@ export function ConsultationModal({ children, prefillMessage, prefillIndustry }:
               </div>
             </div>
             
-            <div className="p-6 pt-4 border-t bg-gray-50/50 mt-auto">
+            <div className="p-6 pt-4 border-t bg-dark-surface/50 mt-auto">
               <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
                 {isSubmitting ? "Submitting..." : "Request a Lead Generation Assessment"}
               </Button>

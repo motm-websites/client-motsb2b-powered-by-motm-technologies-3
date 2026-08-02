@@ -14,10 +14,10 @@ export default function Insights() {
         <meta name="description" content="Practical guides, methodologies, and thought leadership for Indian B2B manufacturing, industrial, and technology sectors." />
       </Helmet>
 
-      <section className="pt-24 pb-16 bg-white">
+      <section className="pt-24 pb-16 bg-card">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-navy tracking-tight mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight mb-6">
               B2B Sales Methodology
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
@@ -31,7 +31,7 @@ export default function Insights() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {posts.map((post) => (
-              <Link key={post.slug} href={`/insights/${post.slug}`} className="group flex flex-col bg-white rounded-3xl shadow-sm border border-border overflow-hidden hover:shadow-lg transition-all duration-300">
+              <Link key={post.slug} href={`/insights/${post.slug}`} className="group flex flex-col bg-card rounded-3xl shadow-[0_1px_0_rgba(255,255,255,0.05)] border border-border overflow-hidden hover:shadow-[0_8px_32px_rgba(0,0,0,0.5)] transition-all duration-300">
                 <div className="h-56 relative overflow-hidden bg-muted">
                   <ImageSlot id={post.image} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                 </div>
@@ -44,7 +44,7 @@ export default function Insights() {
                     <span className="text-xs font-bold text-primary uppercase tracking-wider">{post.category}</span>
                   </div>
                   
-                  <h2 className="font-display font-bold text-2xl text-navy mb-4 leading-tight group-hover:text-primary transition-colors">
+                  <h2 className="font-display font-bold text-2xl text-white mb-4 leading-tight group-hover:text-primary transition-colors">
                     {post.title}
                   </h2>
                   
@@ -52,13 +52,13 @@ export default function Insights() {
                     {post.excerpt}
                   </p>
                   
-                  <div className="flex items-center justify-between mt-auto pt-5 border-t border-border/60 text-sm font-semibold text-muted-foreground">
+                  <div className="flex items-center justify-between mt-auto pt-5 border-t border-border text-sm font-semibold text-muted-foreground">
                     <div className="flex items-center gap-4">
                       <span>{post.date}</span>
                       <span className="w-1 h-1 rounded-full bg-border"></span>
                       <span>{post.readTime}</span>
                     </div>
-                    <span className="text-navy group-hover:text-primary transition-colors">
+                    <span className="text-white group-hover:text-primary transition-colors">
                       <ArrowRight className="w-5 h-5" />
                     </span>
                   </div>
